@@ -5,7 +5,7 @@
 
 或者
 
-2. 直接在地址栏，`https://github.com/SankaiNariko/MapleDing/wiki/DFXX`  
+2. 直接在地址栏输入`https://github.com/SankaiNariko/MapleDing/wiki/DFXX`  
 把 _XX_ 替换成你想要看得那一章。  
 楔子是DF00  
 1-9章是01-09  
