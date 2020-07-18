@@ -9,3 +9,4 @@
 把 _XX_ 替换成你想要看得那一章。  
 楔子是DF00  
 1-9章是01-09  
+ <span style="color:blue">some *blue* text</span>.
